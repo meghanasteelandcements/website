@@ -1,0 +1,1076 @@
+
+/* ==========================================
+MATERIAL GUIDE PAGE
+Meghana Steel & Cements
+========================================== */
+
+.material-guide-page {
+
+    background: var(--bg);
+    min-height: 100vh;
+    overflow: hidden;
+
+}
+
+
+
+/* ==========================================
+HERO
+========================================== */
+
+.material-guide-hero {
+
+    position: relative;
+    padding: calc(var(--nav-height) + 5rem) 0 5rem;
+    background: var(--bg);
+    overflow: hidden;
+
+}
+
+.material-guide-hero::after {
+
+    content: "";
+    position: absolute;
+    width: 430px;
+    height: 430px;
+    right: -170px;
+    top: 20px;
+    border: 1px solid rgba(210, 120, 10, .13);
+    border-radius: 50%;
+    pointer-events: none;
+
+}
+
+.material-guide-hero-content {
+
+    max-width: 850px;
+    position: relative;
+    z-index: 1;
+
+}
+
+.material-guide-hero .section-label {
+
+    color: var(--accent);
+    font-size: .76rem;
+    font-weight: 700;
+    letter-spacing: .25em;
+    margin-bottom: 1.5rem;
+
+}
+
+.material-guide-hero h1 {
+
+    max-width: 850px;
+    font-family: var(--font-heading);
+    font-size: clamp(3rem, 6vw, 5.3rem);
+    line-height: .99;
+    letter-spacing: -.035em;
+    color: var(--heading);
+    margin-bottom: 1.7rem;
+
+}
+
+.material-guide-hero h1 span {
+
+    display: block;
+    color: var(--accent);
+
+}
+
+.material-guide-intro {
+
+    max-width: 690px;
+    font-size: 1.12rem;
+    line-height: 1.9;
+    color: var(--text);
+
+}
+
+.material-guide-hero-meta {
+
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 2.5rem;
+    color: var(--accent-deep);
+    font-size: .72rem;
+    font-weight: 700;
+    letter-spacing: .15em;
+
+}
+
+.guide-meta-divider {
+
+    width: 4px;
+    height: 4px;
+    background: var(--accent);
+    border-radius: 50%;
+
+}
+
+.material-guide-hero-note {
+
+    display: flex;
+    align-items: stretch;
+    gap: 1rem;
+    max-width: 760px;
+    margin-top: 3.5rem;
+
+}
+
+.guide-note-line {
+
+    flex: 0 0 2px;
+    background: var(--accent);
+
+}
+
+.material-guide-hero-note p {
+
+    color: var(--text-muted);
+    font-size: .94rem;
+    line-height: 1.7;
+
+}
+
+
+/* ==========================================
+COMMON GUIDE SECTIONS
+========================================== */
+
+.guide-section {
+
+    padding-block: var(--section-y);
+    scroll-margin-top: calc(var(--nav-height) + var(--subnav-height) + 8px);
+
+}
+
+.guide-section-tinted {
+
+    background: #FAF1E4;
+
+}
+
+.guide-section-heading {
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 3rem;
+    margin-bottom: 3.5rem;
+
+}
+
+.guide-section-heading .section-label,
+.guide-subheading .section-label {
+
+    color: var(--accent);
+    font-size: .73rem;
+    font-weight: 700;
+    letter-spacing: .2em;
+    margin-bottom: 1rem;
+
+}
+
+.guide-section-heading h2 {
+
+    font-family: var(--font-heading);
+    font-size: clamp(2.8rem, 5vw, 4.3rem);
+    line-height: 1;
+    letter-spacing: -.025em;
+    color: var(--heading);
+
+}
+
+.guide-heading-period {
+
+    color: var(--accent);
+
+}
+
+.guide-section-summary {
+
+    max-width: 410px;
+    color: var(--text-muted);
+    font-size: 1rem;
+    line-height: 1.8;
+    padding-bottom: .3rem;
+
+}
+
+
+/* ==========================================
+STEEL FEATURE CARDS
+========================================== */
+
+.guide-feature-grid {
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 4.5rem;
+
+}
+
+.guide-feature-card {
+
+    position: relative;
+    padding: 2.5rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    transition: transform var(--transition), box-shadow var(--transition);
+
+}
+
+.guide-feature-card:hover {
+
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-sm);
+
+}
+
+.guide-card-number {
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    margin-bottom: 1.8rem;
+    background: var(--accent-soft);
+    color: var(--accent-deep);
+    border-radius: 50%;
+    font-size: .76rem;
+    font-weight: 700;
+    letter-spacing: .04em;
+
+}
+
+.guide-feature-card h3,
+.guide-essential-card h3 {
+
+    font-family: var(--font-heading);
+    color: var(--heading);
+    font-size: 1.65rem;
+    margin-bottom: 1rem;
+
+}
+
+.guide-feature-card p,
+.guide-essential-card p {
+
+    color: var(--text);
+    font-size: .96rem;
+    line-height: 1.85;
+
+}
+
+.guide-small-note {
+
+    margin-top: 1.2rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+    color: var(--accent-deep) !important;
+    font-size: .88rem !important;
+
+}
+
+
+/* ==========================================
+SUBHEADINGS
+========================================== */
+
+.guide-subheading {
+
+    margin-bottom: 2rem;
+
+}
+
+.guide-subheading h3 {
+
+    font-family: var(--font-heading);
+    font-size: clamp(1.7rem, 3vw, 2.35rem);
+    color: var(--heading);
+    margin-bottom: .8rem;
+
+}
+
+.guide-subheading > p:last-child {
+
+    max-width: 720px;
+    color: var(--text-muted);
+    font-size: .96rem;
+
+}
+
+.guide-subheading-spaced {
+
+    margin-top: 4.5rem;
+
+}
+
+
+/* ==========================================
+STEEL GRADE TABLE
+========================================== */
+
+.guide-grade-explanation {
+
+    display: grid;
+    grid-template-columns: .75fr 1.5fr;
+    gap: 1.5rem;
+    align-items: stretch;
+
+}
+
+.guide-grade-highlight {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 2rem;
+    background: #292724;
+    border-radius: var(--radius-md);
+    color: white;
+
+}
+
+.guide-grade-highlight > span {
+
+    color: var(--accent-light);
+    font-size: .7rem;
+    font-weight: 700;
+    letter-spacing: .18em;
+
+}
+
+.guide-grade-highlight strong {
+
+    margin: .8rem 0;
+    font-family: var(--font-heading);
+    font-size: 2.8rem;
+    color: #fff;
+
+}
+
+.guide-grade-highlight p {
+
+    color: rgba(255, 255, 255, .76);
+    font-size: .9rem;
+    line-height: 1.8;
+
+}
+
+.guide-table-wrap {
+
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    background: var(--surface);
+
+}
+
+.guide-table {
+
+    width: 100%;
+    min-width: 520px;
+    border-collapse: collapse;
+    text-align: left;
+
+}
+
+.guide-table th {
+
+    padding: 1.1rem 1.2rem;
+    background: #F8EBD7;
+    color: var(--accent-deep);
+    font-size: .72rem;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+
+}
+
+.guide-table td {
+
+    padding: 1.15rem 1.2rem;
+    color: var(--text);
+    font-size: .88rem;
+    line-height: 1.65;
+    border-top: 1px solid var(--border);
+    vertical-align: top;
+
+}
+
+.guide-table-strong {
+
+    color: var(--heading) !important;
+    font-weight: 700;
+
+}
+
+.guide-info-strip {
+
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    padding: 1.3rem 1.5rem;
+    background: var(--accent-soft);
+    border-radius: var(--radius-sm);
+
+}
+
+.guide-info-symbol {
+
+    display: inline-flex;
+    flex: 0 0 23px;
+    align-items: center;
+    justify-content: center;
+    width: 23px;
+    height: 23px;
+    border: 1px solid var(--accent);
+    border-radius: 50%;
+    color: var(--accent-deep);
+    font-family: var(--font-heading);
+    font-size: .85rem;
+    font-weight: 700;
+
+}
+
+.guide-info-strip p {
+
+    color: var(--accent-deep);
+    font-size: .88rem;
+    line-height: 1.7;
+
+}
+
+
+/* ==========================================
+PRIMARY / SECONDARY COMPARISON
+========================================== */
+
+.guide-comparison-grid {
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+
+}
+
+.guide-comparison-card {
+
+    padding: 2rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    background: var(--surface);
+
+}
+
+.guide-comparison-label {
+
+    color: var(--accent);
+    font-size: .7rem;
+    font-weight: 700;
+    letter-spacing: .18em;
+
+}
+
+.guide-comparison-card h4 {
+
+    margin: .8rem 0;
+    font-family: var(--font-heading);
+    font-size: 1.55rem;
+    color: var(--heading);
+
+}
+
+.guide-comparison-card p {
+
+    color: var(--text);
+    font-size: .94rem;
+    line-height: 1.85;
+
+}
+
+.guide-closing-note {
+
+    max-width: 850px;
+    margin-top: 1.5rem;
+    color: var(--text-muted);
+    font-size: .9rem;
+    line-height: 1.8;
+
+}
+
+
+/* ==========================================
+CEMENT
+========================================== */
+
+.guide-cement-intro {
+
+    display: grid;
+    grid-template-columns: 1.4fr .8fr;
+    align-items: center;
+    gap: 3rem;
+    margin-bottom: 4.5rem;
+
+}
+
+.guide-cement-intro h3 {
+
+    margin-bottom: 1rem;
+    font-family: var(--font-heading);
+    font-size: 1.9rem;
+    color: var(--heading);
+
+}
+
+.guide-cement-intro > div:first-child p {
+
+    max-width: 650px;
+    color: var(--text);
+    font-size: 1rem;
+    line-height: 1.9;
+
+}
+
+.guide-cement-grade {
+
+    padding: 2rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+
+}
+
+.guide-cement-grade span {
+
+    color: var(--accent);
+    font-size: .7rem;
+    font-weight: 700;
+    letter-spacing: .16em;
+
+}
+
+.guide-cement-grade strong {
+
+    display: block;
+    margin: .7rem 0;
+    color: var(--heading);
+    font-family: var(--font-heading);
+    font-size: 2.4rem;
+
+}
+
+.guide-cement-grade p {
+
+    color: var(--text-muted);
+    font-size: .85rem;
+    line-height: 1.7;
+
+}
+
+.guide-cement-table {
+
+    min-width: 760px;
+
+}
+
+.guide-standard {
+
+    display: block;
+    margin-top: .3rem;
+    color: var(--text-muted);
+    font-size: .75rem;
+
+}
+
+.guide-cement-notes {
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+
+}
+
+.guide-cement-notes > div {
+
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1.5rem;
+    background: rgba(255, 255, 255, .65);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+
+}
+
+.guide-note-index {
+
+    color: var(--accent);
+    font-family: var(--font-heading);
+    font-size: 1.3rem;
+    font-weight: 700;
+
+}
+
+.guide-cement-notes p {
+
+    color: var(--text);
+    font-size: .9rem;
+    line-height: 1.7;
+
+}
+
+
+/* ==========================================
+CONSTRUCTION ESSENTIALS
+========================================== */
+
+.guide-essentials-grid {
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+
+}
+
+.guide-essential-card {
+
+    padding: 2.3rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    transition: transform var(--transition), box-shadow var(--transition);
+
+}
+
+.guide-essential-card:hover {
+
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-sm);
+
+}
+
+.guide-essential-note {
+
+    margin-top: 1.5rem;
+    padding: 1rem 1.1rem;
+    background: var(--accent-soft);
+    border-left: 2px solid var(--accent);
+    color: var(--accent-deep);
+    font-size: .85rem;
+    line-height: 1.7;
+
+}
+
+
+/* ==========================================
+PRACTICAL NOTES
+========================================== */
+
+.guide-practical-list {
+
+    border-top: 1px solid var(--border);
+
+}
+
+.guide-practical-list article {
+
+    display: grid;
+    grid-template-columns: 65px 1fr;
+    gap: 1.5rem;
+    padding: 2rem 0;
+    border-bottom: 1px solid var(--border);
+
+}
+
+.guide-practical-list article > span {
+
+    color: var(--accent);
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 700;
+
+}
+
+.guide-practical-list h3 {
+
+    margin-bottom: .6rem;
+    font-family: var(--font-heading);
+    font-size: 1.45rem;
+    color: var(--heading);
+
+}
+
+.guide-practical-list p {
+
+    max-width: 850px;
+    color: var(--text);
+    font-size: .94rem;
+    line-height: 1.85;
+
+}
+
+.guide-disclaimer {
+
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-top: 3rem;
+    padding: 1.7rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+
+}
+
+.guide-disclaimer h3 {
+
+    margin-bottom: .5rem;
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+    color: var(--heading);
+
+}
+
+.guide-disclaimer p {
+
+    color: var(--text-muted);
+    font-size: .9rem;
+    line-height: 1.8;
+
+}
+
+
+/* ==========================================
+BOTTOM CTA
+========================================== */
+
+.guide-bottom-cta {
+
+    padding: 5.5rem 0;
+    background: #292724;
+    text-align: center;
+
+}
+
+.guide-bottom-cta .section-label {
+
+    color: var(--accent-light);
+    font-size: .72rem;
+    font-weight: 700;
+    letter-spacing: .2em;
+    margin-bottom: 1.3rem;
+
+}
+
+.guide-bottom-cta h2 {
+
+    max-width: 780px;
+    margin: 0 auto 1rem;
+    color: white;
+    font-family: var(--font-heading);
+    font-size: clamp(2.2rem, 4vw, 3.5rem);
+    line-height: 1.15;
+
+}
+
+.guide-bottom-cta h2 span {
+
+    color: var(--accent-light);
+
+}
+
+.guide-bottom-cta p:not(.section-label) {
+
+    margin-bottom: 2rem;
+    color: rgba(255, 255, 255, .7);
+    font-size: .96rem;
+
+}
+
+.guide-cta-button {
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.2rem;
+    padding: 1rem 1.6rem;
+    background: var(--accent);
+    border: 1px solid var(--accent);
+    border-radius: var(--radius-sm);
+    color: white;
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    font-weight: 600;
+    transition: background var(--transition), transform var(--transition);
+
+}
+
+.guide-cta-button:hover {
+
+    background: var(--accent-hover);
+    transform: translateY(-2px);
+
+}
+
+.guide-cta-button span {
+
+    font-family: var(--font-body);
+    font-size: 1.2rem;
+
+}
+
+
+/* ==========================================
+TABLET
+========================================== */
+
+@media (max-width: 1023px) {
+
+    .material-guide-hero {
+
+        padding-top: calc(var(--nav-height) + 4rem);
+
+    }
+
+    .guide-section {
+
+        padding-block: var(--section-y);
+
+    }
+
+    .guide-section-heading {
+
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 1.2rem;
+
+    }
+
+    .guide-section-summary {
+
+        max-width: 650px;
+
+    }
+
+    .guide-grade-explanation {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .guide-grade-highlight {
+
+        min-height: 190px;
+
+    }
+
+}
+
+
+/* ==========================================
+MOBILE
+========================================== */
+
+@media (max-width: 767px) {
+
+
+    .material-guide-hero {
+
+        padding-top: calc(var(--nav-height) + 3rem);
+        padding-bottom: 3.5rem;
+
+    }
+
+    .material-guide-hero::after {
+
+        width: 260px;
+        height: 260px;
+        right: -160px;
+        top: 50px;
+
+    }
+
+    .material-guide-hero h1 {
+
+        font-size: clamp(2.8rem, 11vw, 4rem);
+
+    }
+
+    .material-guide-intro {
+
+        font-size: 1rem;
+
+    }
+
+    .material-guide-hero-meta {
+
+        gap: .7rem;
+        font-size: .63rem;
+
+    }
+
+    .material-guide-hero-note {
+
+        margin-top: 2.5rem;
+
+    }
+
+    .guide-section {
+
+        padding-block: var(--section-y);
+        scroll-margin-top: calc(var(--nav-height) + var(--subnav-height) + 8px);
+
+    }
+
+    .guide-section-heading {
+
+        margin-bottom: 2.5rem;
+
+    }
+
+    .guide-section-heading h2 {
+
+        font-size: 2.9rem;
+
+    }
+
+    .guide-feature-grid,
+    .guide-comparison-grid,
+    .guide-essentials-grid,
+    .guide-cement-notes {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .guide-feature-card,
+    .guide-essential-card {
+
+        padding: 1.8rem;
+
+    }
+
+    .guide-grade-highlight {
+
+        padding: 1.7rem;
+
+    }
+
+    .guide-cement-intro {
+
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        margin-bottom: 3.5rem;
+
+    }
+
+    .guide-cement-grade {
+
+        padding: 1.7rem;
+
+    }
+
+    .guide-practical-list article {
+
+        grid-template-columns: 38px 1fr;
+        gap: .8rem;
+        padding: 1.6rem 0;
+
+    }
+
+    .guide-disclaimer {
+
+        padding: 1.3rem;
+
+    }
+
+    .guide-bottom-cta {
+
+        padding: 4rem 0;
+
+    }
+
+}
+
+
+/* ==========================================
+SMALL MOBILE
+========================================== */
+
+@media (max-width: 479px) {
+
+    .material-guide-hero h1 {
+
+        font-size: 2.65rem;
+
+    }
+
+    .material-guide-hero-meta {
+
+        letter-spacing: .08em;
+
+    }
+
+    .guide-section-heading h2 {
+
+        font-size: 2.55rem;
+
+    }
+
+    .guide-feature-card h3,
+    .guide-essential-card h3 {
+
+        font-size: 1.45rem;
+
+    }
+
+    .guide-table th,
+    .guide-table td {
+
+        padding: .9rem;
+
+    }
+
+    .guide-bottom-cta h2 {
+
+        font-size: 2.15rem;
+
+    }
+
+}
+
+
+/* ==========================================
+REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .guide-feature-card,
+    .guide-essential-card,
+    .guide-cta-button {
+
+        transition: none;
+
+    }
+
+    .guide-feature-card:hover,
+    .guide-essential-card:hover,
+    .guide-cta-button:hover {
+
+        transform: none;
+
+    }
+
+}

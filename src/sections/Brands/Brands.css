@@ -1,0 +1,458 @@
+/* ==========================================
+   BRANDS SECTION
+========================================== */
+
+.brands{
+
+    padding-block:var(--section-y);
+
+    background:var(--bg);
+
+    overflow:hidden;
+
+}
+
+/* ==========================================
+   CONTAINER
+========================================== */
+
+
+/* ==========================================
+   SECTION LABEL
+========================================== */
+
+.brands-label{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:16px;
+
+    margin-bottom:1.5rem;
+
+}
+
+.brands-label span{
+
+    color:var(--accent);
+
+    text-transform:uppercase;
+
+    letter-spacing:4px;
+
+    font-size:.8rem;
+
+    font-weight:600;
+
+}
+
+.brands-label .label-line{
+
+    width:70px;
+
+    height:1px;
+
+    background:var(--accent);
+
+    opacity:.45;
+
+}
+
+/* ==========================================
+   HEADING
+========================================== */
+
+.brands h2{
+
+    font-family:var(--font-heading);
+
+    font-size:clamp(2.8rem,4vw,4.2rem);
+
+    color:var(--heading);
+
+    margin-bottom:1.5rem;
+
+    line-height:1;
+
+}
+
+.brands-intro{
+
+    max-width:700px;
+
+    margin:0 auto 4.5rem;
+
+    color:var(--text);
+
+    font-size:1.125rem;
+
+    line-height:1.8;
+
+}
+
+/* ==========================================
+   MARQUEE
+========================================== */
+
+.brands-marquee{
+
+    width:100%;
+
+    overflow:hidden;
+
+    position:relative;
+
+    user-select:none;
+
+}
+
+/* subtle fade on left/right */
+
+.brands-marquee::before,
+
+.brands-marquee::after{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    width:120px;
+
+    height:100%;
+
+    z-index:5;
+
+    pointer-events:none;
+
+}
+
+.brands-marquee::before{
+
+    left:0;
+
+    background:linear-gradient(to right,var(--bg),transparent);
+
+}
+
+.brands-marquee::after{
+
+    right:0;
+
+    background:linear-gradient(to left,var(--bg),transparent);
+
+}
+
+/* ==========================================
+   TRACK
+========================================== */
+
+.brands-track{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:28px;
+
+    width:max-content;
+
+    animation: marquee var(--brand-scroll-speed) linear infinite;
+
+}
+
+/* pause while hovering */
+
+.brands-marquee:hover .brands-track{
+
+    animation-play-state:paused;
+
+}
+
+/* ==========================================
+   CARD
+========================================== */
+
+.brand-card{
+
+    flex:0 0 auto;
+
+    width:210px;
+
+    height:110px;
+
+    background: var(--surface);
+
+    border:1px solid var(--border);
+
+    border-radius:8px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    transition:.35s ease;
+
+    box-shadow:var(--shadow-sm);
+
+}
+
+.brand-card:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:var(--shadow-md);
+
+}
+
+/* ==========================================
+   LOGO
+========================================== */
+
+.brand-card img{
+
+    max-width:75%;
+
+    max-height:55%;
+
+    object-fit:fill;
+
+    /* filter:grayscale(100%); */
+
+    /* opacity:.75; */
+
+    transition:.35s ease;
+
+}
+
+.brand-card:hover img{
+
+    /* filter:none; */
+
+    opacity:1;
+
+    /* transform:scale(1.04); */
+
+}
+
+/* ==========================================
+   ANIMATION
+========================================== */
+
+@keyframes marquee{
+
+    from{
+
+        transform:translateX(0);
+
+    }
+
+    to{
+
+        transform:translateX(-50%);
+
+    }
+
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media(max-width:1023px){
+
+    .brands{
+
+        padding-block:var(--section-y);
+
+    }
+
+    .brands-intro{
+
+        margin-bottom:3.5rem;
+
+    }
+
+    .brand-card{
+
+        width:180px;
+
+        height:95px;
+
+    }
+
+    .brands-track{
+
+        gap:22px;
+
+    }
+
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media(max-width:767px){
+
+    .brands{
+
+        padding-block:var(--section-y);
+
+    }
+
+    .brands-label .label-line{
+
+        width:40px;
+
+    }
+
+    .brands h2{
+
+        font-size:2.5rem;
+
+    }
+
+    .brands-intro{
+
+        font-size:1.05rem;
+
+        margin-bottom:3rem;
+
+    }
+
+    .brand-card{
+
+        width:150px;
+
+        height:80px;
+
+    }
+
+    .brands-track{
+
+        gap:16px;
+
+        animation-duration:22s;
+
+    }
+
+    .brands-marquee::before,
+
+    .brands-marquee::after{
+
+        width:50px;
+
+    }
+
+}
+
+/* Spacing between the steel and cement rows */
+.brands-row {
+    margin-top: 45px;
+    width: 100%;
+    overflow: hidden;
+}
+
+/* Steel and cement labels */
+.brands-row-label {
+    max-width: 1200px;
+    margin: 0 auto 15px;
+    padding-left: 60px; /* More space on the left */
+
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: var(--accent);
+}
+
+/* Add extra space after the steel band */
+.brands-row:first-of-type {
+    margin-bottom: 80px;
+}
+
+/* ==========================================
+   CEMENT PRODUCT DISPLAY
+========================================== */
+
+.cement-products {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 28px;
+
+    width: min(92%, 1100px);
+    margin: 35px auto 0;
+}
+
+.cement-product-card {
+    flex: 1;
+    max-width: 230px;
+
+    aspect-ratio: 3 / 4;
+
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 18px;
+
+    box-shadow: var(--shadow-sm);
+    transition: 0.35s ease;
+}
+
+.cement-product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-md);
+}
+
+.cement-product-card img {
+    width: 100%;
+    height: 85%;
+
+    object-fit: contain;
+    object-position: center;
+
+    transition: 0.35s ease;
+}
+
+.cement-product-card:hover img {
+    transform: scale(1.04);
+}
+
+.cement-product-card span {
+    color: var(--heading);
+    font-family: var(--font-heading);
+    font-size: 1.05rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Vertical cards for cement bags only */
+.cement-marquee .brand-card {
+    width: 180px;
+    height: 240px;
+    flex: 0 0 180px;
+}
+
+.cement-marquee .brand-card img {
+    width: 85%;
+    height: 85%;
+    max-width: 85%;
+    max-height: 85%;
+    object-fit: contain;
+}
+

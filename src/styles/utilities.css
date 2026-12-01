@@ -1,0 +1,100 @@
+.container{
+
+    width:min(100% - (2 * var(--gutter)), var(--container-width));
+
+    margin-inline:auto;
+
+}
+
+.flex{
+
+    display:flex;
+
+}
+
+.grid{
+
+    display:grid;
+
+}
+
+.center{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.text-center{
+
+    text-align:center;
+
+}
+
+.section-title{
+
+    margin-bottom:1rem;
+
+}
+
+.section-subtitle{
+
+    max-width:700px;
+
+    margin-inline:auto;
+
+    margin-bottom:4rem;
+
+}
+
+.shadow{
+
+    box-shadow:var(--shadow-md);
+
+}
+
+.radius{
+
+    border-radius:var(--radius-md);
+
+}
+
+.surface{
+
+    background:var(--surface);
+
+}
+
+.mb-sm{
+
+    margin-bottom:1rem;
+
+}
+
+.mb-md{
+
+    margin-bottom:2rem;
+
+}
+
+.mb-lg{
+
+    margin-bottom:3rem;
+
+}
+
+/* BREADCRUMB (shared by catalogue + guide heroes) */
+.breadcrumb{
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:.6rem;
+    margin-bottom:1.5rem;
+    font-size:.85rem;
+    color:var(--text-muted);
+}
+.breadcrumb a{ color:var(--accent-deep); font-weight:600; }
+.breadcrumb a:hover{ text-decoration:underline; }

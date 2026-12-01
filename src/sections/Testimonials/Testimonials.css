@@ -1,0 +1,473 @@
+/* ==========================================
+TESTIMONIALS
+========================================== */
+
+.testimonials{
+
+    padding-block:var(--section-y);
+
+    background:var(--bg);
+
+    overflow:hidden;
+    
+
+}
+
+
+/* ==========================================
+HEADER
+========================================== */
+
+.testimonials-header{
+
+    text-align:center;
+
+    max-width:760px;
+
+    margin:0 auto 4.5rem;
+
+}
+
+.section-label{
+
+    color:var(--accent);
+
+    text-transform:uppercase;
+
+    letter-spacing:4px;
+
+    font-size:.82rem;
+
+    font-weight:600;
+
+    margin-bottom:1.2rem;
+
+}
+
+.testimonials-header h2{
+
+    font-family:var(--font-heading);
+
+    font-size:clamp(3rem,5vw,5rem);
+
+    line-height:.95;
+
+    color:var(--heading);
+
+    margin-bottom:1.5rem;
+
+}
+
+.testimonials-header h2 span{
+
+    color:var(--accent);
+
+}
+
+.section-description{
+
+    max-width:620px;
+
+    margin:0 auto;
+
+    color:var(--text);
+
+    font-size:1.125rem;
+
+    line-height:1.9;
+
+}
+
+/* ==========================================
+DIVIDER
+========================================== */
+
+.heading-divider{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:18px;
+
+    margin-bottom:2rem;
+
+}
+
+.heading-divider span{
+
+    width:110px;
+
+    height:1px;
+
+    background:color-mix(in srgb, var(--accent) 48%, var(--bg));
+
+}
+
+.diamond{
+
+    width:10px;
+
+    height:10px;
+
+    border:1px solid var(--accent);
+
+    transform:rotate(45deg);
+
+}
+
+/* ==========================================
+SLIDER
+========================================== */
+
+.testimonial-slider{
+
+    overflow:hidden;
+
+    margin-bottom:2.5rem;
+
+}
+
+.testimonial-track{
+
+    display:flex;
+
+    transition:.6s ease;
+
+}
+
+.testimonial-page{
+
+    min-width:100%;
+
+    display:grid;
+
+    grid-template-columns:repeat(3, minmax(320px, 380px));
+
+    justify-content:center;
+
+    gap:1.8rem;
+
+}
+
+/* ==========================================
+CARD
+========================================== */
+
+.testimonial-card{
+
+    background:var(--surface);
+
+    border:1px solid color-mix(in srgb, var(--accent) 12%, transparent);
+
+    border-radius:20px;
+
+    padding:2.2rem;
+
+    min-height:420px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-between;
+
+    transition:.35s ease;
+
+    box-shadow:var(--shadow-sm);
+
+}
+
+.testimonial-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:var(--shadow-md);
+
+}
+
+/* ==========================================
+QUOTE
+========================================== */
+
+.quote{
+
+    font-family:var(--font-heading);
+
+    font-size:4.5rem;
+
+    line-height:1;
+
+    color:var(--accent);
+
+    opacity:.75;
+
+    margin-bottom:1rem;
+
+}
+
+/* ==========================================
+REVIEW
+========================================== */
+
+.review{
+
+    font-family:var(--font-heading);
+
+    font-style:italic;
+
+    font-weight:500;
+
+    color:var(--heading);
+
+    font-size:1.15rem;
+
+    line-height:1.7;
+
+    flex:1;
+
+    display:-webkit-box;
+
+    /* -webkit-line-clamp:6; */
+
+    -webkit-box-orient:vertical;
+
+    overflow:hidden;
+
+}
+
+.review-line{
+
+    width:56px;
+
+    height:1px;
+
+    background:var(--accent);
+
+    opacity:.5;
+
+    margin:2rem 0;
+
+}
+
+/* ==========================================
+CUSTOMER
+========================================== */
+
+.customer{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:1rem;
+
+}
+
+.customer img{
+
+    width:64px;
+
+    height:64px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    flex-shrink:0;
+
+    border:2px solid var(--accent-soft);
+
+}
+
+.customer h4{
+
+    color:var(--heading);
+
+    font-size:1.08rem;
+
+    margin-bottom:.25rem;
+
+}
+
+.customer span{
+
+    color:var(--text-muted);
+
+    font-size:1rem;
+
+}
+
+/* ==========================================
+CONTROLS
+========================================== */
+
+.testimonial-controls{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:2rem;
+
+    margin-bottom:2rem;
+
+}
+
+.testimonial-controls button{
+
+    width:46px;
+
+    height:46px;
+
+    border-radius:50%;
+
+    border:1px solid color-mix(in srgb, var(--accent) 25%, transparent);
+
+    background: var(--surface);
+
+    color:var(--heading);
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:1.2rem;
+
+}
+
+.testimonial-controls button:hover{
+
+    background:var(--accent);
+
+    color:white;
+
+}
+
+.dots{
+
+    display:flex;
+
+    gap:10px;
+
+}
+
+.dot{
+
+    width:10px !important;
+
+    height:10px !important;
+
+    border-radius:50% !important;
+
+    border:none !important;
+
+    background:var(--border) !important;
+
+    padding:0;
+
+    transition:transform .3s ease, background .3s ease;
+
+}
+
+.dot.active{
+
+    background:var(--accent) !important;
+
+    transform:scale(1.2);
+
+}
+
+/* ==========================================
+FOOTER
+========================================== */
+
+.testimonial-footer{
+
+    text-align:center;
+
+    color:var(--text);
+
+    font-size:1.05rem;
+
+}
+
+.testimonial-footer span{
+
+    color:var(--accent);
+
+}
+
+/* ==========================================
+TABLET
+========================================== */
+
+@media(max-width:1023px){
+
+.testimonial-page{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.testimonial-card{
+
+    min-height:360px;
+
+}
+
+}
+
+/* ==========================================
+MOBILE
+========================================== */
+
+@media(max-width:767px){
+
+.testimonials{
+
+    padding-block:var(--section-y);
+
+}
+
+.testimonials-header{
+
+    margin-bottom:3rem;
+
+}
+
+.testimonial-page{
+
+    grid-template-columns:1fr;
+
+}
+
+.testimonial-card{
+
+    min-height:auto;
+
+}
+
+.heading-divider span{
+
+    width:60px;
+
+}
+
+.section-description{
+
+    font-size:1.05rem;
+
+}
+
+}

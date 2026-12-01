@@ -1,0 +1,35 @@
+/* ==========================================
+RESPONSIVE BASE
+Tier tokens (--gutter, --section-y, --nav-height, --container-width)
+live in variables.css. Nothing here may set section padding.
+========================================== */
+
+html{
+    -webkit-text-size-adjust:100%;
+    text-size-adjust:100%;
+}
+
+/* anchor targets stop below the sticky header(s) */
+:where(section[id]){
+    scroll-margin-top:calc(var(--nav-height) + 8px);
+}
+
+/* fluid media */
+img,video,iframe,svg{
+    max-width:100%;
+}
+
+/* never let long words / emails push the page sideways */
+p,h1,h2,h3,h4,li,dd,a{
+    overflow-wrap:break-word;
+}
+
+/* large monitors: keep line lengths readable */
+@media (min-width:1920px){
+    html{ font-size:112.5%; }
+}
+
+/* very small phones */
+@media (max-width:359px){
+    html{ font-size:93.75%; }
+}

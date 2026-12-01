@@ -1,0 +1,194 @@
+
+/* ==========================================
+PRODUCT CATALOGUE PAGE
+========================================== */
+
+.catalogue-page{
+
+    background:var(--bg);
+
+    min-height:100vh;
+
+}
+
+/* ==========================================
+HERO
+========================================== */
+
+.catalogue-hero{
+
+    position:relative;
+
+    isolation:isolate;
+
+    overflow:hidden;
+
+    padding-top:calc(var(--nav-height) + 5rem);
+
+    padding-bottom:4rem;
+
+}
+
+/* HERO IMAGE */
+
+.catalogue-hero-image{
+
+    position:absolute;
+
+    top:0;
+
+    right:0;
+
+    width:68%;
+
+    height:100%;
+
+    z-index:-1;
+
+    pointer-events:none;
+
+    -webkit-mask-image:linear-gradient(
+        to right,
+        transparent 0%,
+        rgba(0,0,0,.15) 15%,
+        rgba(0,0,0,.7) 38%,
+        black 58%
+    );
+
+    mask-image:linear-gradient(
+        to right,
+        transparent 0%,
+        rgba(0,0,0,.15) 15%,
+        rgba(0,0,0,.7) 38%,
+        black 58%
+    );
+
+}
+
+.catalogue-hero-image img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    object-position:center;
+
+    display:block;
+
+}
+
+.catalogue-hero .container{
+
+    position:relative;
+
+    z-index:1;
+
+}
+
+.catalogue-hero h1{
+
+    font-family:var(--font-heading);
+
+    font-size:clamp(3rem,5vw,5rem);
+
+    line-height:.95;
+
+    color:var(--heading);
+
+    margin:1rem 0 1.5rem;
+
+}
+
+.catalogue-hero h1 span{
+
+    color:var(--accent);
+
+}
+
+.catalogue-hero-text{
+
+    max-width:760px;
+
+    color:var(--text);
+
+    font-size:1.125rem;
+
+    line-height:1.9;
+
+}
+
+/* ==========================================
+GLOBAL SECTION SPACING
+========================================== */
+
+.catalogue-page .catalogue-section{
+
+    scroll-margin-top:calc(var(--nav-height) + var(--subnav-height) + 8px);
+
+}
+
+/* ==========================================
+TABLET
+========================================== */
+
+@media(max-width:1023px){
+
+    .catalogue-hero{
+
+        padding-top:calc(var(--nav-height) + 4rem);
+
+    }
+
+    .catalogue-hero-image{
+
+        width:72%;
+
+        opacity:.85;
+
+    }
+
+    }
+
+/* ==========================================
+MOBILE
+========================================== */
+
+@media(max-width:767px){
+
+    .catalogue-hero{
+
+        padding-top:calc(var(--nav-height) + 3rem);
+
+        padding-bottom:3rem;
+
+    }
+
+    .catalogue-hero-image{
+
+        width:100%;
+
+        opacity:.28;
+
+        -webkit-mask-image:linear-gradient(
+            to right,
+            transparent 0%,
+            black 100%
+        );
+
+        mask-image:linear-gradient(
+            to right,
+            transparent 0%,
+            black 100%
+        );
+
+    }
+
+    .catalogue-hero-text{
+
+        font-size:1.05rem;
+
+    }
+
+}

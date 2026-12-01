@@ -1,0 +1,277 @@
+/* ==========================================
+CATALOGUE ITEM
+========================================== */
+
+.catalogue-item{
+
+    display:flex;
+
+    flex-direction:column;
+
+    background:#fff;
+
+    border:1px solid rgba(210,132,10,.12);
+
+    border-radius:22px;
+
+    overflow:hidden;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.04);
+
+    transition:.35s ease;
+
+    height:100%;
+
+}
+
+.catalogue-item:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 22px 55px rgba(0,0,0,.08);
+
+}
+
+/* ==========================================
+IMAGE
+========================================== */
+
+.catalogue-item-image{
+
+    aspect-ratio:1;
+
+    background:var(--bg);
+
+    overflow:hidden;
+
+}
+
+.catalogue-item-image img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:contain;
+
+    display:block;
+
+    padding:1.5rem;
+
+    transition:.5s ease;
+
+}
+
+.catalogue-item:hover .catalogue-item-image img{
+
+    transform:scale(1.05);
+
+}
+
+/* ==========================================
+CONTENT
+========================================== */
+
+.catalogue-item-content{
+
+    display:flex;
+
+    flex-direction:column;
+
+    flex:1;
+
+    padding:1.75rem;
+
+}
+
+.catalogue-item-content h3{
+
+    font-family:var(--font-heading);
+
+    color:var(--heading);
+
+    font-size:1.3rem;
+
+    line-height:1.3;
+
+    margin-bottom:.75rem;
+
+}
+
+.catalogue-item-description{
+
+    color:var(--text);
+
+    font-size:1rem;
+
+    line-height:1.7;
+
+    margin-bottom:1.5rem;
+
+}
+
+/* ==========================================
+DETAILS
+========================================== */
+
+.catalogue-details{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:.75rem;
+
+    margin-bottom:2rem;
+
+}
+
+.catalogue-detail{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    gap:1rem;
+
+    padding-bottom:.55rem;
+
+    border-bottom:1px solid rgba(210,132,10,.10);
+
+}
+
+.catalogue-detail dt{
+
+    color:#777;
+
+    font-size:.95rem;
+
+}
+
+.catalogue-detail dd{
+
+    margin:0;
+
+    color:var(--heading);
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    text-align:right;
+
+}
+
+/* ==========================================
+BUTTON
+========================================== */
+
+.catalogue-actions{
+
+    margin-top:auto;
+
+}
+
+.catalogue-actions .btn{
+
+    width:100%;
+
+    justify-content:center;
+
+}
+
+/* ==========================================
+TABLET
+========================================== */
+
+@media(max-width:1023px){
+
+.catalogue-item-content{
+
+    padding:1.5rem;
+
+}
+
+.catalogue-item-content h3{
+
+    font-size:1.2rem;
+
+}
+
+}
+
+/* ==========================================
+MOBILE
+========================================== */
+
+@media(max-width:767px){
+
+.catalogue-item{
+
+    border-radius:18px;
+
+}
+
+.catalogue-item-image{
+
+    aspect-ratio:1;
+
+}
+
+.catalogue-item-image img{
+
+    padding:1rem;
+
+}
+
+.catalogue-item-content{
+
+    padding:1.25rem;
+
+}
+
+.catalogue-item-content h3{
+
+    font-size:1.1rem;
+
+}
+
+.catalogue-item-description{
+
+    font-size:.95rem;
+
+}
+
+.catalogue-detail{
+
+    flex-direction:column;
+
+    gap:.2rem;
+
+    align-items:flex-start;
+
+}
+
+.catalogue-detail dd{
+
+    text-align:left;
+
+}
+
+}
+/* ==========================================
+TEXT-ONLY CARD (category has images turned off,
+or the product has no photo)
+========================================== */
+
+.catalogue-item--text{
+    border-top:4px solid var(--accent);
+}
+
+.catalogue-item--text .catalogue-item-content{
+    padding:2rem 1.75rem 1.75rem;
+}
+
+.catalogue-item--text h3{
+    font-size:1.45rem;
+}

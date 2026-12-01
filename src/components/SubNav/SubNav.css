@@ -1,0 +1,60 @@
+/* Sticky section menu under the main navbar */
+.subnav{
+    position:sticky;
+    top:var(--nav-height);
+    z-index:900;
+    height:var(--subnav-height);
+    background:color-mix(in srgb, var(--bg) 94%, transparent);
+    -webkit-backdrop-filter:blur(16px);
+    backdrop-filter:blur(16px);
+    border-top:1px solid var(--border);
+    border-bottom:1px solid var(--border);
+}
+
+.subnav-inner{
+    height:100%;
+    display:flex;
+    align-items:stretch;
+    justify-content:center;
+    gap:clamp(1.25rem, 3vw, 2.5rem);
+    overflow-x:auto;
+    scrollbar-width:none;
+    -ms-overflow-style:none;
+}
+.subnav-inner::-webkit-scrollbar{ display:none; }
+
+.subnav a{
+    position:relative;
+    flex-shrink:0;
+    display:flex;
+    align-items:center;
+    padding:0 .25rem;
+    color:var(--text);
+    font-size:.82rem;
+    font-weight:600;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    white-space:nowrap;
+    transition:color var(--transition);
+}
+.subnav a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:0;
+    width:0;
+    height:2px;
+    background:var(--accent);
+    transition:width var(--transition);
+}
+.subnav a:hover,
+.subnav a.is-active{ color:var(--accent-deep); }
+.subnav a:hover::after,
+.subnav a.is-active::after{ width:100%; }
+
+@media (max-width:1023px){
+    .subnav-inner{ justify-content:flex-start; }
+}
+@media (max-width:479px){
+    .subnav a{ font-size:.74rem; letter-spacing:.05em; }
+}
